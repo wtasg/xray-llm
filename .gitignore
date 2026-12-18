@@ -1,0 +1,34 @@
+# environments / caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# data / downloads
+models/
+*.part
+
+# binaries — never commit image/binary artifacts
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.bmp
+*.svg
+*.ico
+*.pdf
+*.npy
+*.npz
+*.safetensors
+*.gguf
+
+# generated reports / outputs
+*.html
+dist/
+build/
+*.egg-info/
+
+# internal agent-generated docs
+aidocs/
